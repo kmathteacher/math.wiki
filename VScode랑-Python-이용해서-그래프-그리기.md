@@ -1,5 +1,5 @@
 # 목차
-* [프로그램 설치](#): [[Visual Studio Code]]/[[Python]]/[[Numpy $ Matplotlib]]
+* [프로그램 설치](https://github.com/kmathteacher/math/wiki/VScode%EB%9E%91-Python-%EC%9D%B4%EC%9A%A9%ED%95%B4%EC%84%9C-%EA%B7%B8%EB%9E%98%ED%94%84-%EA%B7%B8%EB%A6%AC%EA%B8%B0#visual-studio-code): [[Visual Studio Code]]/[[Python]]/[[Numpy $ Matplotlib]]
 
 ## 프로그램 설치
 ### Visual Studio Code
