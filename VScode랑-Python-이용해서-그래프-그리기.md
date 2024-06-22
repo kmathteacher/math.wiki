@@ -1,5 +1,5 @@
 # 목차
-* [[프로그램 설치]]: [[Visual Studio Code]]/[[Python]]/[[Numpy $ Matplotlib]]
+* [프로그램 설치](#): [[Visual Studio Code]]/[[Python]]/[[Numpy $ Matplotlib]]
 
 ## 프로그램 설치
 ### Visual Studio Code
@@ -22,3 +22,7 @@
   * 설치가 완료되면 터미널에 다음 명령어를 입력하여 각각의 버젼을 확인하여 설치완료여부를 확인 할 수 있습니다 :
     * python3 -c "import numpy; print(numpy.__version__)"
     * python3 -c "import matplotlib; print(matplotlib.__version__)"
+
+
+
+[프로그램 설치](https://github.com/DMTPARK/mytetration?tab=readme-ov-file#%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%84%A4%EC%B9%98)
