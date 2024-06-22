@@ -1,5 +1,5 @@
 # 목차
-* [프로그램 설치](https://github.com/kmathteacher/math/wiki/VScode%EB%9E%91-Python-%EC%9D%B4%EC%9A%A9%ED%95%B4%EC%84%9C-%EA%B7%B8%EB%9E%98%ED%94%84-%EA%B7%B8%EB%A6%AC%EA%B8%B0#visual-studio-code): [Visual Studio Code](https://github.com/kmathteacher/math/wiki/VScode%EB%9E%91-Python-%EC%9D%B4%EC%9A%A9%ED%95%B4%EC%84%9C-%EA%B7%B8%EB%9E%98%ED%94%84-%EA%B7%B8%EB%A6%AC%EA%B8%B0#visual-studio-code)/[[Python]]/[[Numpy $ Matplotlib]]
+* [프로그램 설치](https://github.com/kmathteacher/math/wiki/VScode%EB%9E%91-Python-%EC%9D%B4%EC%9A%A9%ED%95%B4%EC%84%9C-%EA%B7%B8%EB%9E%98%ED%94%84-%EA%B7%B8%EB%A6%AC%EA%B8%B0#visual-studio-code): [Visual Studio Code](https://github.com/kmathteacher/math/wiki/VScode%EB%9E%91-Python-%EC%9D%B4%EC%9A%A9%ED%95%B4%EC%84%9C-%EA%B7%B8%EB%9E%98%ED%94%84-%EA%B7%B8%EB%A6%AC%EA%B8%B0#visual-studio-code)/[Python](https://github.com/kmathteacher/math/wiki/VScode%EB%9E%91-Python-%EC%9D%B4%EC%9A%A9%ED%95%B4%EC%84%9C-%EA%B7%B8%EB%9E%98%ED%94%84-%EA%B7%B8%EB%A6%AC%EA%B8%B0#python)/[Numpy $ Matplotlib](https://github.com/kmathteacher/math/wiki/VScode%EB%9E%91-Python-%EC%9D%B4%EC%9A%A9%ED%95%B4%EC%84%9C-%EA%B7%B8%EB%9E%98%ED%94%84-%EA%B7%B8%EB%A6%AC%EA%B8%B0#numpy--matplotlib)
 
 ## 프로그램 설치
 ### Visual Studio Code
@@ -24,5 +24,4 @@
     * python3 -c "import matplotlib; print(matplotlib.__version__)"
 
 
-
-[프로그램 설치](https://github.com/DMTPARK/mytetration?tab=readme-ov-file#%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%84%A4%EC%B9%98)
+<출처> [DMT Park](https://github.com/DMTPARK/mytetration?tab=readme-ov-file#user-content-fn-1-2ba2c22a484634fb0dd745ebedac56e7)
